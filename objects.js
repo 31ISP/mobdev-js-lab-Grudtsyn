@@ -26,6 +26,20 @@ const u1 = { name: "Иван", age: 20, city: "Казань" }
 const u2 = { name: "Иван Петров", email: "ivan@mail.ru", city: "Москва" }
 function mergeUsers(user1, user2)
 {
-
+    const finalu ={...user1, ...user2}
+    console.log(finalu)
 }
 mergeUsers(u1, u2)
+
+function countByField(arr, field) {
+    const counts = { true: 0, false: 0 };
+    for (let i = 0; i < arr.length; i++) {
+        if (arr[i][field]) {
+            counts.true++;
+        } else {
+            counts.false++;
+        }
+    }
+    console.log(counts);
+}
+countByField(students, 'passed')
